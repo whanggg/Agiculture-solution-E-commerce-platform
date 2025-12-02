@@ -1,0 +1,38 @@
+2025-04-14 03:32:00 - Error (2): require_once(C:\xampp\htdocs\GroupAssignment\agrimarket/views/partials/header.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\GroupAssignment\agrimarket\views\auth\login.php on line 64
+2025-04-14 03:33:32 - Error (2): require_once(C:\xampp\htdocs\GroupAssignment\agrimarket/views/partials/header.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\GroupAssignment\agrimarket\views\auth\login.php on line 64
+2025-04-14 03:39:55 - Error (8): session_start(): Ignoring session_start() because a session is already active in C:\xampp\htdocs\GroupAssignment\agrimarket\views\auth\register.php on line 9
+2025-04-14 03:39:56 - Error (8): session_start(): Ignoring session_start() because a session is already active in C:\xampp\htdocs\GroupAssignment\agrimarket\views\auth\register.php on line 9
+2025-04-14 03:39:56 - Error (8): session_start(): Ignoring session_start() because a session is already active in C:\xampp\htdocs\GroupAssignment\agrimarket\views\auth\register.php on line 9
+2025-04-14 03:39:56 - Error (8): session_start(): Ignoring session_start() because a session is already active in C:\xampp\htdocs\GroupAssignment\agrimarket\views\auth\register.php on line 9
+2025-04-14 03:39:56 - Error (8): session_start(): Ignoring session_start() because a session is already active in C:\xampp\htdocs\GroupAssignment\agrimarket\views\auth\register.php on line 9
+2025-04-14 03:39:56 - Error (8): session_start(): Ignoring session_start() because a session is already active in C:\xampp\htdocs\GroupAssignment\agrimarket\views\auth\register.php on line 9
+2025-04-14 03:39:57 - Error (8): session_start(): Ignoring session_start() because a session is already active in C:\xampp\htdocs\GroupAssignment\agrimarket\views\auth\register.php on line 9
+2025-04-14 03:39:57 - Error (8): session_start(): Ignoring session_start() because a session is already active in C:\xampp\htdocs\GroupAssignment\agrimarket\views\auth\register.php on line 9
+2025-04-14 15:34:13 - Error (8192): Constant FILTER_SANITIZE_STRING is deprecated in C:\xampp\htdocs\GroupAssignment\agrimarket\views\auth\register.php on line 42
+2025-04-14 15:34:39 - Error (8192): Constant FILTER_SANITIZE_STRING is deprecated in C:\xampp\htdocs\GroupAssignment\agrimarket\views\auth\register.php on line 42
+2025-04-14 15:35:42 - Error (8192): Constant FILTER_SANITIZE_STRING is deprecated in C:\xampp\htdocs\GroupAssignment\agrimarket\views\auth\register.php on line 42
+2025-04-14 15:36:30 - Error (8192): Constant FILTER_SANITIZE_STRING is deprecated in C:\xampp\htdocs\GroupAssignment\agrimarket\views\auth\register.php on line 42
+2025-04-14 15:37:03 - Error (8192): Constant FILTER_SANITIZE_STRING is deprecated in C:\xampp\htdocs\GroupAssignment\agrimarket\views\auth\register.php on line 42
+2025-04-14 15:57:27 - Error (8): session_start(): Ignoring session_start() because a session is already active in C:\xampp\htdocs\GroupAssignment\agrimarket\views\partials\customer-header.php on line 2
+2025-04-14 15:57:28 - Error (8): session_start(): Ignoring session_start() because a session is already active in C:\xampp\htdocs\GroupAssignment\agrimarket\views\partials\customer-header.php on line 2
+2025-04-14 15:59:54 - Error (8): session_start(): Ignoring session_start() because a session is already active in C:\xampp\htdocs\GroupAssignment\agrimarket\views\partials\customer-header.php on line 2
+2025-04-14 16:00:45 - Error (8): session_start(): Ignoring session_start() because a session is already active in C:\xampp\htdocs\GroupAssignment\agrimarket\views\partials\customer-header.php on line 2
+2025-04-14 16:00:45 - Error (8): session_start(): Ignoring session_start() because a session is already active in C:\xampp\htdocs\GroupAssignment\agrimarket\views\partials\customer-header.php on line 2
+2025-04-14 16:00:46 - Error (8): session_start(): Ignoring session_start() because a session is already active in C:\xampp\htdocs\GroupAssignment\agrimarket\views\partials\customer-header.php on line 2
+2025-04-14 16:00:46 - Error (8): session_start(): Ignoring session_start() because a session is already active in C:\xampp\htdocs\GroupAssignment\agrimarket\views\partials\customer-header.php on line 2
+2025-04-14 16:00:50 - Error (8): session_start(): Ignoring session_start() because a session is already active in C:\xampp\htdocs\GroupAssignment\agrimarket\views\partials\customer-header.php on line 2
+2025-04-14 16:01:08 - Error (8): session_start(): Ignoring session_start() because a session is already active in C:\xampp\htdocs\GroupAssignment\agrimarket\views\partials\customer-header.php on line 2
+2025-04-14 16:01:52 - Error (8): session_start(): Ignoring session_start() because a session is already active in C:\xampp\htdocs\GroupAssignment\agrimarket\views\partials\customer-header.php on line 2
+2025-04-14 16:01:55 - Error (8): session_start(): Ignoring session_start() because a session is already active in C:\xampp\htdocs\GroupAssignment\agrimarket\views\partials\customer-header.php on line 2
+2025-04-14 16:14:47 - Error (8192): number_format(): Passing null to parameter #1 ($num) of type float is deprecated in C:\xampp\htdocs\GroupAssignment\agrimarket\views\customer\dashboard.php on line 87
+2025-04-14 16:15:01 - Error (8192): number_format(): Passing null to parameter #1 ($num) of type float is deprecated in C:\xampp\htdocs\GroupAssignment\agrimarket\views\customer\dashboard.php on line 87
+2025-04-14 16:15:37 - Error (8192): number_format(): Passing null to parameter #1 ($num) of type float is deprecated in C:\xampp\htdocs\GroupAssignment\agrimarket\views\customer\dashboard.php on line 87
+2025-04-14 16:15:37 - Error (8192): number_format(): Passing null to parameter #1 ($num) of type float is deprecated in C:\xampp\htdocs\GroupAssignment\agrimarket\views\customer\dashboard.php on line 87
+2025-04-14 16:15:37 - Error (8192): number_format(): Passing null to parameter #1 ($num) of type float is deprecated in C:\xampp\htdocs\GroupAssignment\agrimarket\views\customer\dashboard.php on line 87
+2025-04-14 16:15:38 - Error (8192): number_format(): Passing null to parameter #1 ($num) of type float is deprecated in C:\xampp\htdocs\GroupAssignment\agrimarket\views\customer\dashboard.php on line 87
+2025-04-14 16:15:38 - Error (8192): number_format(): Passing null to parameter #1 ($num) of type float is deprecated in C:\xampp\htdocs\GroupAssignment\agrimarket\views\customer\dashboard.php on line 87
+2025-04-14 16:15:38 - Error (8192): number_format(): Passing null to parameter #1 ($num) of type float is deprecated in C:\xampp\htdocs\GroupAssignment\agrimarket\views\customer\dashboard.php on line 87
+2025-04-14 16:15:38 - Error (8192): number_format(): Passing null to parameter #1 ($num) of type float is deprecated in C:\xampp\htdocs\GroupAssignment\agrimarket\views\customer\dashboard.php on line 87
+2025-04-14 16:15:39 - Error (8192): number_format(): Passing null to parameter #1 ($num) of type float is deprecated in C:\xampp\htdocs\GroupAssignment\agrimarket\views\customer\dashboard.php on line 87
+2025-04-14 16:15:55 - Error (8192): number_format(): Passing null to parameter #1 ($num) of type float is deprecated in C:\xampp\htdocs\GroupAssignment\agrimarket\views\customer\dashboard.php on line 87
+2025-04-14 17:24:29 - Error (2): Undefined array key "role" in C:\xampp\htdocs\GroupAssignment\agrimarket\views\vendor\dashboard.php on line 5

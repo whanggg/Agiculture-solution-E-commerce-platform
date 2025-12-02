@@ -1,0 +1,13 @@
+{
+    "name": "agrimarket/agrimarket",
+    "description": "An e-commerce platform for agricultural products",
+    "type": "project",
+    "autoload": {
+        "psr-4": {
+            "App\\": "agrimarket/src/"
+        }
+    },
+    "require": {
+        "php": ">=7.4"
+    }
+} 
